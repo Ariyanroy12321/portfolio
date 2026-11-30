@@ -1,14 +1,17 @@
 import React, { useRef, useState, useEffect } from 'react'
-
+//images
 import cloud_l from '../assets/cloud_l.png'
 import cloud_r from '../assets/cloud_r.png'
 import label from '../assets/label.png'
 import profile from '../assets/profile.png'
 
+//gsap
 import { gsap } from "gsap";
 import { useGSAP } from "@gsap/react";
 import { SplitText } from "gsap/SplitText";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+
 
 gsap.registerPlugin(useGSAP, ScrollTrigger, SplitText);
 
@@ -312,8 +315,8 @@ const Base = () => {
                                     {[
                                         ["Languages", ["C", "Python", "Java"]],
                                         ["Web", ["HTML", "CSS", "JavaScript"]],
-                                        ["Frameworks", ["React", "Express.js", "Tailwind CSS"]],
-                                        ["Build tools", ["Vite"]],
+                                        ["Frameworks", ["React", "Express.js", "Tailwind CSS" ,"gsap"]],
+                                        ["Build tools", ["Vite" , "git"]],
                                         ["Databases", ["SQL", "MongoDB"]],
                                         ["Core concepts", ["DSA", "OOP"]],
                                     ].map(([group, items]) => (
